@@ -1,0 +1,15 @@
+{
+  "name": "codex-billion-context",
+  "version": "0.1.0",
+  "description": "Codex 专用接入层，使用 billion-context 原版压缩引擎及 acp-kernel。",
+  "author": { "name": "Yannis931123" },
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Codex Billion Context",
+    "shortDescription": "上下文压缩与还原、独立运行时、连接诊断",
+    "developerName": "Yannis931123",
+    "category": "Developer Tools"
+  }
+}

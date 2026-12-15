@@ -1,0 +1,11 @@
+{
+  "name": "yannis-billion-context",
+  "interface": { "displayName": "Yannis · Billion Context" },
+  "plugins": [{
+    "name": "codex-billion-context",
+    "version": "0.1.0",
+    "source": { "source": "local", "path": "./" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Developer Tools"
+  }]
+}

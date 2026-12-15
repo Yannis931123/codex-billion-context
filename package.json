@@ -1,0 +1,10 @@
+{
+  "name": "codex-billion-context",
+  "version": "0.1.0",
+  "description": "Standalone Codex integration for the billion-context compression engine",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "setup": "node bin/cli.mjs setup", "doctor": "node bin/cli.mjs doctor" },
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md"
+}
